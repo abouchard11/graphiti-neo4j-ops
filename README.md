@@ -1,8 +1,13 @@
-# Graphiti Neo4j Ops
+<h1 align="center">Graphiti Neo4j Ops</h1>
 
-[![Validate](https://github.com/abouchard11/graphiti-neo4j-ops/actions/workflows/validate.yml/badge.svg)](https://github.com/abouchard11/graphiti-neo4j-ops/actions/workflows/validate.yml)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23502544.svg)](https://doi.org/10.5281/zenodo.23502544)
-[![Release](https://img.shields.io/github/v/release/abouchard11/graphiti-neo4j-ops)](https://github.com/abouchard11/graphiti-neo4j-ops/releases/latest)
+<p align="center">
+  <a href="https://github.com/abouchard11/graphiti-neo4j-ops/actions/workflows/validate.yml"><img src="https://github.com/abouchard11/graphiti-neo4j-ops/actions/workflows/validate.yml/badge.svg" alt="Validate"></a>
+  <a href="https://doi.org/10.5281/zenodo.23502544"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.23502544.svg" alt="DOI"></a>
+  <a href="https://github.com/abouchard11/graphiti-neo4j-ops/releases/latest"><img src="https://img.shields.io/github/v/release/abouchard11/graphiti-neo4j-ops" alt="Release"></a>
+</p>
+
+<p align="center"><b>Hardened local Neo4j operations for Graphiti: health recovery, safe backups, and macOS automation.</b></p>
+
 A production-minded local Neo4j runtime for
 [Graphiti](https://github.com/getzep/graphiti): loopback-only networking,
 health-driven recovery, safe Community Edition backups, and optional macOS
@@ -151,3 +156,7 @@ This repo is the **entity-store ops** lane. Agent memory that lands here is supp
 - [llm-safety-gate](https://github.com/abouchard11/llm-safety-gate) — fail-closed discipline at the classifier layer
 - [yapoleons-court](https://github.com/abouchard11/yapoleons-court) — shipped product where the model cannot own the score
 - Upstream: [getzep/graphiti](https://github.com/getzep/graphiti)
+
+---
+
+Built by [Alex Bouchard](https://github.com/abouchard11) at [MidnightDev](https://midnightdev.dev) · [Work with me](https://midnightdev.dev/services)
